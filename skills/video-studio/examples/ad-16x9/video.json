@@ -1,0 +1,66 @@
+{
+  "title": "Product promo 16:9",
+  "lang": "en",
+  "format": "16:9",
+  "style": "dark",
+  "voice": "en-kathleen",
+  "music": {
+    "mood": "tech",
+    "volume": 0.18
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Ship videos from code",
+      "sub": "Local. Free. Repeatable.",
+      "say": "Ship videos straight from code.",
+      "bg": "grid"
+    },
+    {
+      "type": "bullets",
+      "title": "Why teams switch",
+      "items": [
+        "One JSON spec per video",
+        "Voice, music and captions built in",
+        "Automatic quality checks"
+      ],
+      "say": "One spec per video. Voice, music and captions built in. And automatic quality checks.",
+      "sfx": [
+        {
+          "name": "pop",
+          "t": 0.6
+        },
+        {
+          "name": "pop",
+          "t": 1.6
+        },
+        {
+          "name": "pop",
+          "t": 2.8
+        }
+      ],
+      "bg": "grid"
+    },
+    {
+      "type": "stat",
+      "value": 10,
+      "suffix": "x",
+      "label": "faster iteration",
+      "say": "Iterate ten times faster.",
+      "sfx": [
+        {
+          "name": "ding",
+          "t": 0.8
+        }
+      ],
+      "bg": "grid"
+    },
+    {
+      "type": "cta",
+      "text": "Try it today",
+      "button": "Get started",
+      "say": "Try it today.",
+      "bg": "grid"
+    }
+  ]
+}

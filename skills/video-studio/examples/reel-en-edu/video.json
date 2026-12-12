@@ -1,0 +1,70 @@
+{
+  "title": "Educational Reel: how rainbows form",
+  "lang": "en",
+  "format": "9:16",
+  "style": "clean",
+  "voice": "en-kathleen",
+  "music": {
+    "mood": "calm",
+    "volume": 0.18
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "text": "How does a rainbow form?",
+      "emoji": "🌈",
+      "say": "How does a rainbow actually form?",
+      "bg": "blobs"
+    },
+    {
+      "type": "bullets",
+      "title": "Three steps",
+      "items": [
+        "Sunlight enters a raindrop",
+        "Light bends and splits into colors",
+        "It reflects and exits at 42°"
+      ],
+      "say": "Sunlight enters a raindrop. The light bends and splits into its colors. Then it reflects inside and exits at about forty two degrees.",
+      "sfx": [
+        {
+          "name": "pop",
+          "t": 0.7
+        },
+        {
+          "name": "pop",
+          "t": 2.3
+        },
+        {
+          "name": "pop",
+          "t": 4.2
+        }
+      ]
+    },
+    {
+      "type": "stat",
+      "value": 42,
+      "suffix": "°",
+      "label": "the rainbow angle",
+      "sub": "from the line opposite the sun",
+      "say": "That forty two degree angle is why every rainbow is a perfect arc.",
+      "sfx": [
+        {
+          "name": "ding",
+          "t": 1.0
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "text": "Look away from the sun, toward the rain.",
+      "author": "Rainbow rule of thumb",
+      "say": "To see one, look away from the sun, toward the rain."
+    },
+    {
+      "type": "cta",
+      "text": "Follow for more science",
+      "button": "Follow",
+      "say": "Follow for more quick science."
+    }
+  ]
+}

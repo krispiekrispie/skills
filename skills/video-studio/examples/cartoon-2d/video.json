@@ -1,0 +1,99 @@
+{
+  "title": "2D мультфильм: Кот и Робот",
+  "lang": "ru",
+  "format": "16:9",
+  "style": "kids",
+  "voice": "ru-dmitri",
+  "music": {
+    "mood": "playful",
+    "volume": 0.2
+  },
+  "scenes": [
+    {
+      "type": "cartoon",
+      "world": "forest",
+      "text": "Кот и Робот",
+      "characters": [
+        {
+          "kind": "cat",
+          "x": 0.3,
+          "anim": "wave"
+        },
+        {
+          "kind": "robot",
+          "x": 0.7,
+          "flip": true,
+          "anim": "idle"
+        }
+      ],
+      "speaker": 0,
+      "bubble": "Привет! Пойдём гулять?",
+      "say": "Привет! Пойдём гулять?",
+      "sfx": [
+        {
+          "name": "boing",
+          "t": 0.2
+        }
+      ]
+    },
+    {
+      "type": "cartoon",
+      "world": "forest",
+      "characters": [
+        {
+          "kind": "cat",
+          "x": 0.3,
+          "anim": "walk"
+        },
+        {
+          "kind": "robot",
+          "x": 0.62,
+          "flip": true,
+          "anim": "jump"
+        }
+      ],
+      "speaker": 1,
+      "bubble": "Бип-буп! Я за!",
+      "say": "Бип-буп! Я с радостью!",
+      "sec": 3
+    },
+    {
+      "type": "cartoon",
+      "world": "sky",
+      "characters": [
+        {
+          "kind": "bunny",
+          "x": 0.25,
+          "anim": "dance"
+        },
+        {
+          "kind": "blob",
+          "x": 0.5,
+          "anim": "jump"
+        },
+        {
+          "kind": "cat",
+          "x": 0.75,
+          "flip": true,
+          "anim": "dance"
+        }
+      ],
+      "speaker": 1,
+      "bubble": "Ура, друзья!",
+      "say": "А вот и друзья! Ура!",
+      "sfx": [
+        {
+          "name": "sparkle",
+          "t": 0.3
+        }
+      ]
+    },
+    {
+      "type": "title",
+      "text": "Конец!",
+      "sub": "Спасибо, что смотрели",
+      "emoji": "🎉",
+      "say": "Спасибо, что смотрели!"
+    }
+  ]
+}
