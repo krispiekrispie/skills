@@ -1,0 +1,28 @@
+{
+  "name": "video-studio-engine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local Remotion engine for the video-studio skill. Reads a compact video.json spec and renders MP4. No cloud, no API keys.",
+  "scripts": {
+    "studio": "remotion studio src/index.ts"
+  },
+  "dependencies": {
+    "@fontsource/manrope": "5.2.8",
+    "@fontsource/rubik": "5.2.8",
+    "@fontsource/unbounded": "5.2.8",
+    "@react-three/fiber": "9.3.0",
+    "@remotion/cli": "4.0.549",
+    "@remotion/layout-utils": "4.0.549",
+    "@remotion/three": "4.0.549",
+    "@remotion/transitions": "4.0.549",
+    "react": "19.1.1",
+    "react-dom": "19.1.1",
+    "remotion": "4.0.549",
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.12",
+    "@types/three": "0.170.0",
+    "typescript": "5.9.2"
+  }
+}

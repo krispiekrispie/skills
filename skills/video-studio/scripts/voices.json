@@ -1,0 +1,12 @@
+{
+  "_note": "Only voices whose WHOLE training chain permits commercial use are marked commercial:true (source: OHF-Voice/piper1-gpl docs/COMMERCIAL_USE.md). 'check' = not on that list: personal / non-commercial use only until you verify the MODEL_CARD yourself.",
+  "defaults": {"ru": "ru-denis", "en": "en-kathleen"},
+  "voices": {
+    "ru-denis":    {"model": "ru_RU-denis-medium",    "lang": "ru", "gender": "m", "dataset": "CC0",            "commercial": true},
+    "ru-dmitri":   {"model": "ru_RU-dmitri-medium",   "lang": "ru", "gender": "m", "dataset": "CC0",            "commercial": true},
+    "ru-irina":    {"model": "ru_RU-irina-medium",    "lang": "ru", "gender": "f", "dataset": "unverified",     "commercial": "check"},
+    "en-kathleen": {"model": "en_US-kathleen-medium", "lang": "en", "gender": "f", "dataset": "CC0",            "commercial": true},
+    "en-joe":      {"model": "en_US-joe-medium",      "lang": "en", "gender": "m", "dataset": "CC0",            "commercial": true},
+    "en-ljspeech": {"model": "en_US-ljspeech-medium", "lang": "en", "gender": "f", "dataset": "Public domain",  "commercial": true}
+  }
+}

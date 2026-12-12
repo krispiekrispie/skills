@@ -1,0 +1,54 @@
+{
+  "title": "3D мультик: Робот в космосе",
+  "lang": "en",
+  "format": "9:16",
+  "style": "neon",
+  "voice": "en-joe",
+  "music": {
+    "mood": "epic",
+    "volume": 0.2
+  },
+  "scenes": [
+    {
+      "type": "scene3d",
+      "preset": "hero",
+      "hero": {
+        "kind": "robot",
+        "color": "#60A5FA"
+      },
+      "text": "Meet Bolt",
+      "say": "Meet Bolt, the little robot with a big dream.",
+      "sfx": [
+        {
+          "name": "pop",
+          "t": 0.3
+        }
+      ]
+    },
+    {
+      "type": "scene3d",
+      "preset": "planet",
+      "text": "Next stop: space",
+      "say": "Today he is flying to the farthest planet.",
+      "bg": "blobs"
+    },
+    {
+      "type": "scene3d",
+      "preset": "cubes",
+      "text": "Power up",
+      "say": "First, he needs to charge up his energy cubes.",
+      "sfx": [
+        {
+          "name": "riser",
+          "t": 0.1
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Follow Bolt",
+      "button": "Follow",
+      "say": "Follow Bolt on his journey."
+    }
+  ]
+}
